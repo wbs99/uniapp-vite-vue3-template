@@ -7,7 +7,7 @@
 <script setup lang="ts">
 
 onLoad(() => {
-  console.log('你好')
+  console.log('首页加载完成')
 })
 </script>
 
